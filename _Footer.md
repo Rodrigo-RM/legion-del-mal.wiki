@@ -1,1 +1,1 @@
-Footer de Wiki
+Footer de Home
