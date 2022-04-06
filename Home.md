@@ -3,3 +3,5 @@
 Hola .. mi primera pag Wiki
 
 ### para mayor información, favor de escribir aquí:
+
+[Escribame aquí](Contacto)
