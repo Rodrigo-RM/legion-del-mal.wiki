@@ -2,6 +2,6 @@
 
 Hola .. mi primera pag Wiki
 
-### para mayor información, favor de escribir aquí:
+### para mayor información:
 
 [Escribame aquí](Contacto)
